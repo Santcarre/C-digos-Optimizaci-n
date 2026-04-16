@@ -1,0 +1,15 @@
+# Archivos ocultos y entorno virtual
+.venv/
+venv/
+env/
+.env
+
+# Archivos de la caché de Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Archivos propios del Sistema Operativo
+.DS_Store
+Thumbs.db
